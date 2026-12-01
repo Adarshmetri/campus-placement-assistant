@@ -1,0 +1,130 @@
+[
+  {
+    "company": "Aster Analytics (Demo)",
+    "role": "Data & AI Analyst",
+    "location": "Hyderabad",
+    "min_cgpa": 6.5,
+    "deadline_offset": 7,
+    "branches": ["Bioengineering", "Computer Science", "Electrical Engineering"],
+    "documents": [
+      {
+        "title": "Aster Analytics Analyst Job Description",
+        "kind": "Job description",
+        "sections": [
+          {"heading": "Role and required skills", "body": "The analyst cleans datasets, writes SQL queries, and presents basic findings to project teams. The role values Python, relational databases, and the ability to explain technical decisions clearly."},
+          {"heading": "Technical interview preparation", "body": "Review SQL joins, grouping, and NULL handling. Be ready to explain a project, a data quality issue you encountered, and how you evaluated your result. Python questions focus on basic data processing."}
+        ]
+      },
+      {
+        "title": "Aster Analytics Campus Placement Notice",
+        "kind": "Placement notice",
+        "sections": [
+          {"heading": "Interview rounds", "body": "The selection process has three rounds in order: a 45-minute online assessment, a 30-minute technical interview, and a 20-minute HR interview. Candidates who pass a round progress to the next one."},
+          {"heading": "Online assessment format", "body": "The online assessment covers logical reasoning, SQL queries, and short Python problems. The SQL questions include joins and aggregation. The assessment is remote and lasts 45 minutes."},
+          {"heading": "HR interview and documents", "body": "The HR interview covers teamwork and interest in the role. Bring a copy of your résumé and your campus ID to the interviews."}
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Cobalt Cloud (Demo)",
+    "role": "Platform Engineering Trainee",
+    "location": "Bengaluru",
+    "min_cgpa": 7.5,
+    "deadline_offset": 12,
+    "branches": ["Computer Science", "Electrical Engineering"],
+    "documents": [
+      {
+        "title": "Cobalt Cloud Platform Trainee Job Description",
+        "kind": "Job description",
+        "sections": [
+          {"heading": "Role and technical preparation", "body": "The trainee helps maintain internal platform tools. Study Linux commands, HTTP basics, and troubleshooting simple Python scripts. Prior experience with cloud accounts is optional."},
+          {"heading": "Project discussion", "body": "Prepare a short example of debugging an application. Explain the symptom, how you narrowed down the cause, and how you checked the fix."}
+        ]
+      },
+      {
+        "title": "Cobalt Cloud Campus Placement Notice",
+        "kind": "Placement notice",
+        "sections": [
+          {"heading": "Interview rounds", "body": "Selection has two rounds: a 60-minute practical Linux and Python exercise followed by a technical discussion about your solution. This drive has no separate HR round."},
+          {"heading": "Assessment format", "body": "During the practical exercise, candidates answer Linux terminal questions and fix a short Python script. The assessment is proctored in a campus lab."}
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Cedar Health Insights (Demo)",
+    "role": "Research Data Associate",
+    "location": "Pune",
+    "min_cgpa": 6.0,
+    "deadline_offset": 3,
+    "branches": ["Bioengineering", "Chemical Engineering", "Computer Science"],
+    "documents": [
+      {
+        "title": "Cedar Health Research Data Associate Job Description",
+        "kind": "Job description",
+        "sections": [
+          {"heading": "Role and required skills", "body": "The role involves cleaning study datasets and communicating basic statistical findings. Review missing-value handling, descriptive statistics, and how to present a chart to a non-technical audience."},
+          {"heading": "Case study preparation", "body": "Prepare to describe how you would validate a spreadsheet and summarize patterns. The team values a clear rationale and transparent assumptions."}
+        ]
+      },
+      {
+        "title": "Cedar Health Campus Placement Notice",
+        "kind": "Placement notice",
+        "sections": [
+          {"heading": "Interview rounds", "body": "Candidates complete a take-home data cleaning case study and then attend a panel interview. The panel discusses the case study, data quality checks, and the candidate’s communication approach."},
+          {"heading": "Case study timing", "body": "Candidates have 48 hours from receipt to submit the take-home case study. The panel interview lasts 25 minutes."}
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Northstar Systems (Demo)",
+    "role": "Business Technology Associate",
+    "location": "Gurugram",
+    "min_cgpa": 7.0,
+    "deadline_offset": 15,
+    "branches": ["Bioengineering", "Computer Science", "Mechanical Engineering"],
+    "documents": [
+      {
+        "title": "Northstar Systems Associate Job Description",
+        "kind": "Job description",
+        "sections": [
+          {"heading": "Role and case interview preparation", "body": "Associates map client processes and explain where software could save time. Prepare to structure an ambiguous problem, compare alternatives, and present a recommendation with its trade-offs."}
+        ]
+      },
+      {
+        "title": "Northstar Systems Campus Placement Notice",
+        "kind": "Placement notice",
+        "sections": [
+          {"heading": "Interview rounds", "body": "The selection sequence is a group case discussion followed by an individual behavioral interview. The behavioral interview asks for examples of leadership and collaboration."},
+          {"heading": "Group case discussion format", "body": "Candidates receive a short business scenario. The group has 10 minutes to discuss it and 5 minutes to present a joint recommendation."}
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Juniper Data Works (Demo)",
+    "role": "Data Operations Intern",
+    "location": "Chennai",
+    "min_cgpa": 6.0,
+    "deadline_offset": -2,
+    "branches": ["Bioengineering", "Computer Science", "Mechanical Engineering"],
+    "documents": [
+      {
+        "title": "Juniper Data Works Internship Job Description",
+        "kind": "Job description",
+        "sections": [
+          {"heading": "Role and required skills", "body": "The internship focuses on data validation and updating weekly reports. Prepare to explain a small data cleaning project and the quality checks you would add."}
+        ]
+      },
+      {
+        "title": "Juniper Data Works Campus Placement Notice",
+        "kind": "Placement notice",
+        "sections": [
+          {"heading": "Interview rounds", "body": "Shortlisted candidates attend one 30-minute data operations interview. The discussion covers spreadsheets, data validation, and reporting."}
+        ]
+      }
+    ]
+  }
+]

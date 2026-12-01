@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Placement Assistant</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame">
+      <p class="scope">Campus placement</p>
+      <h1>Find your next drive.</h1>
+      <p>Check where you qualify and prepare with answers from the drive’s placement notice and job description.</p>
+      <p class="demo">Demo data · Sample drives and documents</p>
+    </div>
+  </header>
+  <main class="frame layout">
+    <section aria-labelledby="drives-title" class="drive-section">
+      <div class="section-heading">
+        <h2 id="drives-title">Placement drives</h2>
+        <p id="result-count" role="status"></p>
+      </div>
+      <form id="filters" class="filters">
+        <label>Branch<select id="branch" name="branch"><option value="">All branches</option></select></label>
+        <label>Your CGPA<input id="cgpa" name="cgpa" type="number" min="0" max="10" step="0.01" placeholder="e.g. 6.98"></label>
+        <label>Applications close by<input id="closing-by" name="closing_by" type="date"></label>
+        <label class="check"><input name="include_closed" type="checkbox" value="1"> Include closed drives</label>
+        <button type="submit" class="primary">Apply filters</button>
+      </form>
+      <p id="filter-error" class="error" role="alert" hidden></p>
+      <ul id="drive-list" class="drive-list" aria-label="Matching placement drives"></ul>
+      <p id="empty-drives" class="empty" hidden>No drives match these filters.</p>
+    </section>
+    <section aria-labelledby="interview-title" class="interview">
+      <div class="section-heading"><h2 id="interview-title">Interview prep</h2></div>
+      <p id="current-drive">Select a drive to get started.</p>
+      <p id="answer-mode" class="mode"></p>
+      <form id="ask-form">
+        <label for="question">Ask about this drive</label>
+        <textarea id="question" name="question" maxlength="500" placeholder="What are the interview rounds?" required rows="3" disabled></textarea>
+        <div class="examples" aria-label="Example questions">
+          <button type="button" data-question="What are the interview rounds?" disabled>Interview rounds</button>
+          <button type="button" data-question="How should I prepare for the technical interview?" disabled>Technical prep</button>
+        </div>
+        <button class="primary" id="ask-button" type="submit" disabled>Find an answer</button>
+      </form>
+      <div id="answer-status" class="response" aria-live="polite"></div>
+      <ol id="sources" class="sources" aria-label="Source excerpts"></ol>
+    </section>
+  </main>
+</body>
+</html>
